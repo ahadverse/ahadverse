@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="40" viewBox="0 0 201 40" role="img" aria-label="Ahad Hossain">
+  <title>Ahad Hossain</title>
+  <style>
+    .n { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-weight: 600; font-size: 32px; fill: #f0f6fc; }
+  </style>
+  <!-- "Ahad Hossain" typed with a dotless i (&#305;). The dot is a separate shape: it leaps to the H,
+       hops over o-s-s-a, lands on the i and bounces. 5.93s loop. -->
+  <text class="n" x="1" y="39.5" textLength="198.86" lengthAdjust="spacingAndGlyphs">Ahad Hossa&#305;n</text>
+  <rect x="174.83" y="16" width="4.4" height="4.1" rx="1.7" fill="#f0f6fc">
+    <animate attributeName="x" dur="5.93s" repeatCount="indefinite" values="174.83;135.16;95.49;95.49;106.13;116.77;125.075;133.38;140.28;147.18;154.505;161.83;168.33;174.83;174.83;174.83;174.83;174.83;174.83" keyTimes="0;0.05481;0.10961;0.12985;0.15852;0.18718;0.21585;0.24452;0.27319;0.30185;0.33052;0.35919;0.38786;0.41653;0.49241;0.5683;0.61551;0.66273;1"/>
+    <animate attributeName="y" dur="5.93s" repeatCount="indefinite" calcMode="spline" values="16;1.5;11.8;11.8;4.8;17.8;10.8;17.8;10.8;17.8;10.8;17.8;9;16;4;16;12;16;16" keyTimes="0;0.05481;0.10961;0.12985;0.15852;0.18718;0.21585;0.24452;0.27319;0.30185;0.33052;0.35919;0.38786;0.41653;0.49241;0.5683;0.61551;0.66273;1"
+      keySplines="0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0 0 1 1; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0.2 0.7 0.4 1; 0.6 0 0.8 0.4; 0 0 1 1"/>
+  </rect>
+</svg>

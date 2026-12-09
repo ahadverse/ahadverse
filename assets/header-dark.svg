@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="84" viewBox="0 0 640 84" role="img" aria-label="Hi, I'm Ahad Hossain">
+  <title>Hi, I'm Ahad Hossain</title>
+
+  <defs>
+  </defs>
+
+  <style>
+    .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 48px; }
+    .plain { fill: #e6edf3; }
+    .emoji { font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif; font-size: 44px; }
+  </style>
+
+  <text class="t plain" x="59" y="60" textLength="48" lengthAdjust="spacingAndGlyphs">Hi</text>
+
+  <!-- Waving hand -->
+  <text class="emoji" x="150" y="58" text-anchor="middle">
+    &#x1F44B;
+    <animateTransform attributeName="transform" type="rotate" dur="2.6s" repeatCount="indefinite"
+      values="0 160 60; 16 160 60; -8 160 60; 16 160 60; -4 160 60; 10 160 60; 0 160 60; 0 160 60"
+      keyTimes="0; 0.08; 0.16; 0.24; 0.32; 0.40; 0.48; 1"/>
+  </text>
+
+  <text class="t plain" x="190" y="60" textLength="67" lengthAdjust="spacingAndGlyphs">I'm</text>
+
+  <!-- Name: solid accent colour (static). -->
+  <text class="t" fill="#22d3ee" x="273 306.75 335.65 361.48 391.2 404.44 441.2 470.55 491.67 512.8 538.62 552.26" y="60">Ahad Hossain</text>
+</svg>

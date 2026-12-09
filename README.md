@@ -1,12 +1,12 @@
+<h1 align="center">Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px" alt="waving hand"/> I'm <picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/name-light.svg"><img src="assets/name-dark.svg" alt="Ahad Hossain" width="201" height="40"></picture></h1>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" alt="Hi, I'm Ahad Hossain" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/roles-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/roles-light.svg">
+    <img src="assets/roles-dark.svg" alt="Full-Stack Developer · Web, Mobile &amp; Desktop" width="640">
   </picture>
 </p>
-
-<h3 align="center">Full-Stack Developer · Web, Mobile &amp; Desktop</h3>
 
 <p align="center">
   Node.js · TypeScript · Next.js · PostgreSQL · React Native · Kotlin · Electron
@@ -15,11 +15,11 @@
 <p align="center">
   <a href="https://ahad-hossain.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ahad--hossain.vercel.app-0891b2?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:ahad.devops@gmail.com"><img src="https://img.shields.io/badge/Email-ahad.devops%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/ahad-verse"><img src="https://img.shields.io/badge/LinkedIn-Ahad_Hossain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ahad-hossain-b37492216"><img src="https://img.shields.io/badge/LinkedIn-Ahad_Hossain-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://wa.me/8801790156861"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
 ## About
 
@@ -32,7 +32,7 @@ Recent work includes an SMS gateway built for the Bangladesh market (BulkBarta),
 - **Infrastructure:** AWS EC2, DigitalOcean, Nginx, PM2 and CI/CD
 - **Availability:** open to full-time roles and freelance projects, remote-friendly
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
 ## Tech Stack
 
@@ -103,7 +103,7 @@ Recent work includes an SMS gateway built for the Bangladesh market (BulkBarta),
   </tr>
 </table>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
 ## Featured Projects
 
@@ -117,9 +117,30 @@ Recent work includes an SMS gateway built for the Bangladesh market (BulkBarta),
 | **[StoreTunnel](https://storetunnel.com.bd)** | Multi-tenant e-commerce SaaS — marketing site and platform for launching online stores                                                                                                                                                                                                                                  | Next.js, TypeScript, Tailwind CSS                       |
 | **LeadHarvest**                               | Chrome extension for scraping and organizing business leads                                                                                                                                                                                                                                                             | JavaScript, Chrome Extension APIs                       |
 
+<!-- Status badges ping each site in real time. Topicmatic points at its working URL until topicmatic.com is live: then change url=...newsportal.smartshope24.com to url=https%3A%2F%2Ftopicmatic.com -->
+<p align="center">
+  <strong>Live in production</strong><br>
+  <a href="https://bulkbarta.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fbulkbarta.com&label=BulkBarta&up_message=live&down_message=offline&up_color=2ea043&down_color=d73a49&style=flat-square" alt="BulkBarta status"/></a>
+  <a href="https://fatexia.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Ffatexia.com&label=Fatexia&up_message=live&down_message=offline&up_color=2ea043&down_color=d73a49&style=flat-square" alt="Fatexia status"/></a>
+  <a href="https://newsportal.smartshope24.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fnewsportal.smartshope24.com&label=Topicmatic&up_message=live&down_message=offline&up_color=2ea043&down_color=d73a49&style=flat-square" alt="Topicmatic status"/></a>
+  <a href="https://storetunnel.com.bd"><img src="https://img.shields.io/website?url=https%3A%2F%2Fstoretunnel.com.bd&label=StoreTunnel&up_message=live&down_message=offline&up_color=2ea043&down_color=d73a49&style=flat-square" alt="StoreTunnel status"/></a>
+</p>
+
 > Live demos and case studies are on my [portfolio](https://ahad-hossain.vercel.app).
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
+
+## How I Build
+
+A typical production setup I design, build and deploy:
+
+<p align="center">
+  <img src="assets/architecture.svg" width="100%" alt="Architecture: web, mobile and desktop clients go through Nginx to a Node.js and TypeScript REST API, which uses PostgreSQL and Redis and hands background jobs to BullMQ workers that call payments, webhooks and third-party APIs.">
+</p>
+
+Queue-based background processing keeps the API responsive, and CI/CD with PM2 on AWS EC2 or DigitalOcean makes every release repeatable.
+
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
 ## GitHub Stats
 
@@ -132,8 +153,18 @@ Recent work includes an SMS gateway built for the Bangladesh market (BulkBarta),
   <img src="https://streak-stats.demolab.com/?user=ahadverse&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" width="60%"/>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" height="6" alt=""></p>
 
 ## Let's Work Together
 
-I'm open to full-time roles and freelance projects. The fastest way to reach me is email: **[ahad.devops@gmail.com](mailto:ahad.devops@gmail.com)**
+I'm open to full-time roles and freelance projects. If you have a product to build or a system to scale, send me a short note with:
+
+- what you want to build, and who it is for
+- your timeline
+- any existing systems it needs to integrate with
+
+<p align="center">
+  <a href="mailto:ahad.devops@gmail.com?subject=Project%20inquiry&body=Hi%20Ahad%2C%0A%0AI%27d%20like%20to%20discuss%20a%20project.%0A%0AWhat%20I%20want%20to%20build%3A%0ATimeline%3A%0A"><img src="https://img.shields.io/badge/Start_a_project-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ahad"/></a>
+  <a href="https://wa.me/8801790156861?text=Hi%20Ahad%2C%20I%27d%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/Chat_on-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat with Ahad on WhatsApp"/></a>
+  <a href="https://ahad-hossain.vercel.app"><img src="https://img.shields.io/badge/View-Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
